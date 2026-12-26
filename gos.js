@@ -143,7 +143,7 @@ function recalc() {
     '<div style="font-size:11.5px;font-weight:800;color:#15803d;text-transform:uppercase">Госсубсидия ' + pct + '% одобряется</div>' +
     '<div class="res-big mono">− ' + fmt(sub) + '</div>' +
     '<div style="font-size:13px;color:#111827;margin-bottom:4px">Цена при возврате КАСКО (353-ФЗ): <b class="mono" style="white-space:nowrap">' + fmt(fin) + '</b></div>' +
-    '<div style="font-size:12.5px;color:#4b5563;margin-bottom:8px">Если оставить КАСКО (~' + fmt(kasko) + '): <b class="mono" style="white-space:nowrap">' + fmt(fin + kasko) + '</b> · <a href="https://b2c.pampadu.ru/index.html#50dde50f-ef8e-4ea6-ab4a-6ab660f362a0" target="_blank" rel="nofollow sponsored" style="color:#b45309;text-decoration:underline;font-weight:700">сравнить полисы →</a></div>' +
+    '<div style="font-size:12.5px;color:#4b5563;margin-bottom:8px">Если оставить КАСКО (~' + fmt(kasko) + '): <b class="mono" style="white-space:nowrap">' + fmt(fin + kasko) + '</b> · <a href="https://b2c.pampadu.ru/index.html#50dde50f-ef8e-4ea6-ab4a-6ab660f362a0" target="_blank" rel="nofollow sponsored" style="color:#b45309;text-decoration:underline;font-weight:700" style="display:inline-flex;align-items:center;gap:6px;margin-top:8px;padding:7px 14px;border-radius:8px;background:#fff7ed;border:1.5px solid #f97316;color:#c2410c;font-weight:700;font-size:13px;text-decoration:none;box-shadow:0 1px 2px rgba(249,115,22,0.12);">Сравнить цены на КАСКО в 15 страховых →</a></div>' +
     '<div class="docs-box"><b>📄 Обязательные документы:</b><br>' + DOCS[ST.sub] + '</div>';
 }
 window.addEventListener('DOMContentLoaded', () => { pickGroup('med_edu', 'Медики и педагоги', document.querySelector('#grpTiles .tile')); renderModelTiles(); });
