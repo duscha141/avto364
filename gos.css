@@ -329,3 +329,28 @@ aside.sum-card {
 @media (min-width: 769px) {
   #mobStickyBar { display: none !important; }
 }
+
+/* === MOBILE 2COL ALL === */
+@media (max-width: 768px) {
+  #wiz > div > div[class*="grid"],
+  #wiz div[style*="grid"] {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 8px !important;
+  }
+  #wiz > div > div[class*="grid"] > *,
+  #wiz div[style*="grid"] > * {
+    padding: 10px 9px !important;
+    min-height: 0 !important;
+  }
+  #wiz > div > div[class*="grid"] h4,
+  #wiz > div > div[class*="grid"] strong {
+    font-size: 13px !important;
+    line-height: 1.25 !important;
+  }
+  #wiz > div > div[class*="grid"] p,
+  #wiz > div > div[class*="grid"] small {
+    font-size: 11px !important;
+    line-height: 1.25 !important;
+  }
+}
