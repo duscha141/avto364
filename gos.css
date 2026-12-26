@@ -332,25 +332,35 @@ aside.sum-card {
 
 /* === MOBILE 2COL ALL === */
 @media (max-width: 768px) {
-  #wiz > div > div:has(> div:nth-child(2)),
-  #wiz > div > div[class] {
+  .tile-grid {
     display: grid !important;
     grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
     gap: 8px !important;
+    width: 100% !important;
   }
-  #wiz > div > div:has(> div:nth-child(2)) > div,
-  #wiz > div > div[class] > div {
+  .tile {
     position: relative !important;
     padding: 10px 26px 10px 10px !important;
     min-height: 0 !important;
     width: 100% !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 4px !important;
   }
-  #wiz h4, #wiz strong, #wiz [class*="title"] {
+  .tile .tile-chk {
+    top: 8px !important;
+    right: 8px !important;
+    width: 18px !important;
+    height: 18px !important;
+    font-size: 11px !important;
+  }
+  .tile b {
     font-size: 13px !important;
     line-height: 1.25 !important;
     word-break: break-word !important;
   }
-  #wiz p, #wiz small, #wiz [class*="sub"], #wiz [class*="desc"] {
+  .tile span {
     font-size: 11px !important;
     line-height: 1.25 !important;
   }
