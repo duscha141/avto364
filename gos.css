@@ -227,7 +227,7 @@ html, body { max-width: 100%; overflow-x: clip; }
 body {
   background: #eeece6 !important;
 }
-.panel, aside.sum-card, #wiz, .wiz-left {
+.panel, aside.sum-card {
   background: #ffffff !important;
   border: 1.5px solid #cbd5e1 !important;
   box-shadow: 0 6px 20px rgba(15, 23, 42, 0.07) !important;
@@ -235,6 +235,11 @@ body {
 aside.sum-card {
   border-color: #94a3b8 !important;
   box-shadow: 0 10px 28px rgba(15, 23, 42, 0.11) !important;
+}
+#wiz, .wiz-left, .res-box, .sum-body {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
 }
 .wiz-grid {
   gap: 24px !important;
