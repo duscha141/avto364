@@ -98,16 +98,26 @@ footer{padding:28px 0 44px;color:#6b7280;font-size:13px;border-top:1px solid #e5
 html, body { max-width: 100%; overflow-x: clip; }
 * { box-sizing: border-box; }
 @media (max-width: 768px) {
+  header {
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    overflow: visible !important;
+    position: sticky;
+    top: 0;
+  }
   header, main, section, footer, .wrap {
     max-width: 100% !important;
     width: 100% !important;
     padding-left: 14px !important;
     padding-right: 14px !important;
-    overflow-x: hidden;
   }
   .wrap.nav {
+    height: auto !important;
+    min-height: 0 !important;
     flex-wrap: wrap !important;
-    gap: 10px !important;
+    align-items: center !important;
+    gap: 8px !important;
     padding-top: 10px !important;
     padding-bottom: 10px !important;
   }
@@ -122,25 +132,24 @@ html, body { max-width: 100%; overflow-x: clip; }
     width: 100% !important;
     display: flex !important;
     flex-wrap: wrap !important;
-    gap: 8px 14px !important;
-    padding-top: 6px;
+    gap: 6px 14px !important;
+    padding-top: 8px;
     border-top: 1px solid rgba(15,23,42,0.08);
   }
   .nav-links a { font-size: 13px !important; }
   .hero h1 { font-size: 24px !important; line-height: 1.25 !important; }
-  .wiz-grid, .res-grid, .cards-grid, .grid-2, .grid-3, .sc-list, .reg-list {
+  .wiz-grid, .res-grid, .cards-grid, .grid-2, .grid-3 {
     display: grid !important;
     grid-template-columns: 1fr !important;
   }
-  .sc-item, .reg-item, .sc-link, .reg-row, a[class*="sc"], a[class*="reg"] {
+  section a[href$=".html"] {
     flex-direction: column !important;
     align-items: flex-start !important;
     gap: 6px !important;
-    white-space: normal !important;
-    width: 100% !important;
   }
-  .sc-item span, .reg-item span, .sc-tag, .badge {
+  section a[href$=".html"] span {
     white-space: normal !important;
+    text-align: left !important;
   }
   input[type="number"], input[type="text"], select {
     max-width: 100% !important;
