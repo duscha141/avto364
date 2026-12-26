@@ -170,53 +170,50 @@ html, body { max-width: 100%; overflow-x: clip; }
 /* === PRINT SHEET === */
 @media print {
   @page { size: A4 portrait; margin: 14mm 16mm; }
-  body { background: #fff !important; color: #0f172a !important; font-size: 11.5pt !important; }
-  header, footer, .hero, #wiz, #secTables, .btn-next, .btn-cta, .cpa-box, .kasko-link, nav, .nav-links {
-    display: none !important;
+  body * { visibility: hidden !important; }
+  .top-bar, .top-bar *, aside.sum-card, aside.sum-card * {
+    visibility: visible !important;
   }
-  section:not(:has(aside.sum-card)) {
+  .btn-next, .btn-cta, .cpa-box, .kasko-link, button, a[href*="ppdu.ru"], a[href*="pampadu.ru"] {
     display: none !important;
+    visibility: hidden !important;
   }
   .top-bar {
+    position: absolute !important;
+    left: 0 !important;
+    top: 0 !important;
+    width: 100% !important;
     background: #fff !important;
     color: #0f172a !important;
     border-bottom: 2px solid #0f172a !important;
     padding: 0 0 8pt 0 !important;
-    margin-bottom: 14pt !important;
   }
   .top-bar::after {
     content: "СПРАВКА-РАСЧЁТ СУБСИДИИ ПО ГОСПРОГРАММЕ АВТОКРЕДИТОВАНИЯ · AVTO364.RU";
     display: block;
     font-weight: 700;
-    font-size: 13pt;
-    margin-top: 8pt;
-    letter-spacing: 0.02em;
-  }
-  .wrap, .wiz-grid, main, section {
-    display: block !important;
-    width: 100% !important;
-    max-width: 100% !important;
-    padding: 0 !important;
-    margin: 0 !important;
+    font-size: 12.5pt;
+    margin-top: 6pt;
   }
   aside.sum-card {
-    display: block !important;
+    position: absolute !important;
+    left: 0 !important;
+    top: 62pt !important;
     width: 100% !important;
     max-width: 100% !important;
-    position: static !important;
     box-shadow: none !important;
     border: 1.5pt solid #0f172a !important;
     padding: 14pt 16pt !important;
-    margin: 0 !important;
     background: #fff !important;
+    color: #0f172a !important;
   }
   aside.sum-card::after {
     content: "Памятка сформирована в онлайн-определителе avto364.ru по актуальным правилам ПП РФ № 364 и № 719 (порог 3 000 баллов с 01.12.2026). Отказ от навязанного страхования и доп. услуг возможен в течение 30 календарных дней по ФЗ № 353.";
     display: block;
-    margin-top: 16pt;
-    padding-top: 10pt;
+    margin-top: 14pt;
+    padding-top: 8pt;
     border-top: 1px solid #cbd5e1;
-    font-size: 9.5pt;
+    font-size: 9pt;
     color: #475569;
   }
 }
