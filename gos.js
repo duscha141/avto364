@@ -155,3 +155,28 @@ function openBankModal() {
   m.classList.add('open');
 }
 function closeBankModal() { const m = document.getElementById('bankModal'); if (m) m.classList.remove('open'); }
+
+;(function(){
+  function syncMobBar(){
+    var bar = document.getElementById('mobStickyBar');
+    if(!bar){
+      bar = document.createElement('div');
+      bar.id = 'mobStickyBar';
+      bar.innerHTML = '<div class="msb-sum"><span>Ваш расчёт</span><b id="msbVal">—</b></div><a href="#sumResult" class="msb-btn">К расчёту и банкам ↓</a>';
+      document.body.appendChild(bar);
+    }
+    var box = document.getElementById('sumResult');
+    var valEl = document.getElementById('msbVal');
+    if(box && valEl){
+      var m = box.innerText.match(/[-−]\s*[\d\s]+\s*₽/);
+      valEl.textContent = m ? ('Субсидия ' + m[0].replace(/\s+/g,' ')) : 'Проверьте условия';
+    }
+  }
+  window.addEventListener('DOMContentLoaded', function(){
+    syncMobBar();
+    var target = document.getElementById('sumResult');
+    if(target && window.MutationObserver){
+      new MutationObserver(syncMobBar).observe(target, {childList:true, subtree:true, characterData:true});
+    }
+  });
+})();
