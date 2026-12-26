@@ -170,9 +170,11 @@ html, body { max-width: 100%; overflow-x: clip; }
 /* === PRINT SHEET === */
 @media print {
   @page { size: A4 portrait; margin: 14mm 16mm; }
-  body { background: #fff !important; color: #0f172a !important; font-size: 12pt !important; }
-  header, footer, .hero, #wizForm, .wiz-left, .wiz-steps, #secTables, section:not(#wiz),
-  .btn-next, .btn-cta, .cpa-box, .kasko-link, nav, .nav-links {
+  body { background: #fff !important; color: #0f172a !important; font-size: 11.5pt !important; }
+  header, footer, .hero, #wiz, #secTables, .btn-next, .btn-cta, .cpa-box, .kasko-link, nav, .nav-links {
+    display: none !important;
+  }
+  section:not(:has(aside.sum-card)) {
     display: none !important;
   }
   .top-bar {
@@ -190,20 +192,28 @@ html, body { max-width: 100%; overflow-x: clip; }
     margin-top: 8pt;
     letter-spacing: 0.02em;
   }
-  #wiz, .wrap, .wiz-grid, .wiz-right, .res-card {
+  .wrap, .wiz-grid, main, section {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+  aside.sum-card {
     display: block !important;
     width: 100% !important;
     max-width: 100% !important;
     position: static !important;
     box-shadow: none !important;
-    border: none !important;
-    padding: 0 !important;
+    border: 1.5pt solid #0f172a !important;
+    padding: 14pt 16pt !important;
     margin: 0 !important;
+    background: #fff !important;
   }
-  .res-card::after {
+  aside.sum-card::after {
     content: "Памятка сформирована в онлайн-определителе avto364.ru по актуальным правилам ПП РФ № 364 и № 719 (порог 3 000 баллов с 01.12.2026). Отказ от навязанного страхования и доп. услуг возможен в течение 30 календарных дней по ФЗ № 353.";
     display: block;
-    margin-top: 18pt;
+    margin-top: 16pt;
     padding-top: 10pt;
     border-top: 1px solid #cbd5e1;
     font-size: 9.5pt;
