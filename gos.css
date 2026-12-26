@@ -99,12 +99,11 @@ html, body { max-width: 100%; overflow-x: clip; }
 * { box-sizing: border-box; }
 @media (max-width: 768px) {
   header {
+    position: static !important;
     height: auto !important;
     min-height: 0 !important;
     max-height: none !important;
     overflow: visible !important;
-    position: sticky;
-    top: 0;
   }
   header, main, section, footer, .wrap {
     max-width: 100% !important;
@@ -115,28 +114,38 @@ html, body { max-width: 100%; overflow-x: clip; }
   .wrap.nav {
     height: auto !important;
     min-height: 0 !important;
+    display: flex !important;
     flex-wrap: wrap !important;
     align-items: center !important;
+    justify-content: space-between !important;
     gap: 8px !important;
     padding-top: 10px !important;
     padding-bottom: 10px !important;
   }
-  .wrap.nav .logo { font-size: 18px !important; }
+  .wrap.nav .logo {
+    font-size: 16px !important;
+    white-space: nowrap !important;
+  }
   .wrap.nav .btn-next {
-    margin-left: auto;
-    padding: 7px 11px !important;
-    font-size: 12px !important;
+    margin-left: auto !important;
+    padding: 6px 10px !important;
+    font-size: 11px !important;
+    white-space: nowrap !important;
   }
   .nav-links {
     order: 3;
     width: 100% !important;
     display: flex !important;
-    flex-wrap: wrap !important;
-    gap: 6px 14px !important;
+    flex-wrap: nowrap !important;
+    justify-content: space-between !important;
+    gap: 8px !important;
     padding-top: 8px;
     border-top: 1px solid rgba(15,23,42,0.08);
   }
-  .nav-links a { font-size: 13px !important; }
+  .nav-links a {
+    font-size: 12px !important;
+    white-space: nowrap !important;
+  }
   .hero h1 { font-size: 24px !important; line-height: 1.25 !important; }
   .wiz-grid, .res-grid, .cards-grid, .grid-2, .grid-3 {
     display: grid !important;
