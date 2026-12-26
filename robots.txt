@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://avto364.ru/sitemap.xml

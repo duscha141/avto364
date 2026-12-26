@@ -1,0 +1,135 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ГосАвтоСкан — Определитель субсидии по госпрограмме автокредитования 2026–2027</title>
+<link rel="stylesheet" href="gos.css"><meta name="description" content="Онлайн-определитель льготного автокредита по ПП РФ № 364 (ред. от 01.12.2026): расчёт скидки 10%, 20%, 25%, 35% и 40%, проверка 3 000 баллов локализации и печать справки.">
+<link rel="canonical" href="https://avto364.ru/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ГосАвтоСкан — Определитель субсидии по госпрограмме автокредитования 2026–2027">
+<meta property="og:description" content="Онлайн-определитель льготного автокредита по ПП РФ № 364 (ред. от 01.12.2026): расчёт скидки 10%, 20%, 25%, 35% и 40%, проверка 3 000 баллов локализации и печать справки.">
+<meta property="og:url" content="https://avto364.ru/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Какой лимит стоимости автомобиля по госпрограмме в 2026–2027 году?","acceptedAnswer":{"@type":"Answer","text":"По Постановлению Правительства РФ № 364 предельная стоимость автомобиля с ДВС составляет 2 000 000 ₽, для 7-местных авто (семьи с 3+ детьми) — 2 300 000 ₽, для микроавтобусов (5+ детей) — 4 500 000 ₽."}},
+{"@type":"Question","name":"Почему Haval Jolion, Москвич 3 и Solaris исключили из госпрограммы с 1 декабря 2026 года?","acceptedAnswer":{"@type":"Answer","text":"С 1 декабря 2026 года порог локализации по Постановлению № 719 повышен с 2 500 до 3 000 баллов для ДВС. В сегменте ДВС остались модели LADA, УАЗ и ГАЗ."}},
+{"@type":"Question","name":"Можно ли вернуть навязанное КАСКО и карты помощи по госпрограмме?","acceptedAnswer":{"@type":"Answer","text":"Да, по Федеральному закону № 353-ФЗ заёмщик вправе отказаться от навязанных платных услуг и страхования жизни в течение 30 календарных дней (период охлаждения) с полным возвратом средств."}}
+]}
+</script>
+</head><body>
+<div class="gov-strip"><div class="wrap"><span>Нормативная база: Постановление Правительства РФ № 364 · ПП № 719 (ред. от 01.12.2026)</span><span class="mono">Бюджет 2027 г.: 17,4 млрд ₽ · Проверено 26.12.2026</span></div></div>
+<header><div class="wrap nav">
+  <a href="index.html" class="logo"><span class="logo-mark">364</span> ГосАвтоСкан</a>
+  <nav class="nav-links">
+    <a href="#wiz">Определитель</a>
+    <a href="#secTables">Таблица скидок</a>
+    <a href="mediki-i-pedagogi-2027.html">Памятки и сценарии</a>
+  </nav>
+  <button type="button" class="btn-next" style="padding:10px 16px;font-size:13px" onclick="window.print()">🖨 Справка-расчёт PDF</button>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div class="pill-status"><span class="dot-live"></span> Правила проверены 26.12.2026 · Перезапуск ПП РФ № 364 от 01.12.2026</div>
+  <h1>Узнайте вашу субсидию на автомобиль по госпрограмме 2027</h1>
+  <p class="hero-sub">Персональный определитель по новым правилам локализации (3 000+ баллов): рассчитаем размер скидки от государства, проверим риски отказа и покажем чистую выгоду после возврата КАСКО по 353-ФЗ.</p>
+
+  <div id="wiz" class="app-grid">
+    <div class="panel">
+      <div class="wiz-head">
+        <div><div class="wiz-title">Рассчитать субсидию по ПП РФ № 364</div><div class="wiz-sub">3 параметра · Бюджет 2027 года: 17,4 млрд ₽</div></div>
+        <span class="badge-rule">Порог ДВС: 3 000 баллов</span>
+      </div>
+
+      <div id="stepPane1">
+        <div class="step-q">Кто оформляет автомобиль?</div>
+        <div class="step-hint">От категории зависит размер скидки (от 10% до 40%) и ценовой потолок</div>
+        <div id="grpTiles" class="tile-grid">
+          <div class="tile selected" onclick="pickGroup('med_edu','Медики и педагоги',this)"><div class="tile-chk">✓</div><div class="tile-ico">🏥</div><div><b>Медики и педагоги</b><span>Госмедицина и образование · 20%</span></div></div>
+          <div class="tile" onclick="pickGroup('family','Семья с детьми',this)"><div class="tile-chk">✓</div><div class="tile-ico">👨‍👩‍👧‍👦</div><div><b>Семья с детьми</b><span>2, 3+ или 5+ детей · 10% / 20%</span></div></div>
+          <div class="tile" onclick="pickGroup('svo','Участники СВО и семьи',this)"><div class="tile-chk">✓</div><div class="tile-ico">🛡️</div><div><b>Участники СВО и семьи</b><span>Стандарт 20% · Ранение 40%</span></div></div>
+          <div class="tile" onclick="pickGroup('ev_all','Электромобили РФ',this)"><div class="tile-chk">✓</div><div class="tile-ico">⚡</div><div><b>Электромобили РФ</b><span>Evolute, Москвич 3е, Voyah · 35%</span></div></div>
+          <div class="tile" onclick="pickGroup('invalid','Инвалидность',this)"><div class="tile-chk">✓</div><div class="tile-ico">♿</div><div><b>Инвалидность (ИПРА)</b><span>Скидка 20% (можно без прав)</span></div></div>
+          <div class="tile" onclick="pickGroup('dfo_main','Дальний Восток (ДФО)',this)"><div class="tile-chk">✓</div><div class="tile-ico">🧭</div><div><b>Дальний Восток (ДФО)</b><span>Прописка в ДФО · Скидка 25%</span></div></div>
+        </div>
+        <div id="subPills" class="sub-pills"></div>
+        
+      </div>
+
+      <div id="stepPane2" style="margin-top:26px;padding-top:22px;border-top:1px solid #e5e7eb">
+        <div class="step-q">Где вы прописаны и соблюдены ли условия?</div>
+        <div class="step-hint">Проверяем обязательные требования Постановления № 364 до визита в салон</div>
+        <div id="regTiles" class="tile-grid" style="grid-template-columns:1fr 1fr">
+          <div class="tile selected" onclick="pickRegion('rf',this)"><div class="tile-chk">✓</div><b>Регионы РФ</b><span>Базовый тариф скидки (10% / 20%)</span></div>
+          <div class="tile" onclick="pickRegion('dfo',this)"><div class="tile-chk">✓</div><b>Дальний Восток (ДФО)</b><span>Повышенная субсидия 25% (от 1 ребёнка)</span></div>
+        </div>
+        <label id="chkRowGov" class="chk-line"><input id="chkGov" type="checkbox" checked onchange="recalc()"> Работаю в государственной или муниципальной организации (не частная клиника/школа)</label>
+        <label id="chkRowKids" class="chk-line" style="display:none"><input id="chkKids" type="checkbox" checked onchange="recalc()"> Все учитываемые дети младше 18 лет на дату сделки</label>
+        <label class="chk-line"><input id="chkEpts" type="checkbox" checked onchange="recalc()"> Автомобиль новый (без учёта в ГИБДД), 2026 г.в. или ЭПТС от 01.12.2025</label>
+        <label class="chk-line"><input id="chkLoan" type="checkbox" onchange="recalc()"> У меня (или созаёмщика) были другие автокредиты в 2025–2027 годах</label>
+        
+      </div>
+
+      <div id="stepPane3" style="margin-top:26px;padding-top:22px;border-top:1px solid #e5e7eb">
+        <div class="step-q">Выберите модель из реестра Минпромторга</div>
+        <div class="step-hint">Красным отмечены модели, исключённые с 1 декабря 2026 из-за порога 3 000 баллов</div>
+        <div id="modelTiles" class="tile-grid"></div>
+        <div style="margin:14px 0 18px"><label style="display:block;font-size:13px;font-weight:700;color:#374151;margin-bottom:6px">Стоимость автомобиля у дилера по ДКП (₽):</label><input id="inpPrice" class="fld-in mono" type="number" inputmode="numeric" value="1690000" oninput="recalc()"></div>
+        
+      </div>
+    </div>
+
+    <aside class="panel sum-card">
+      <div class="sum-top">
+        <div class="sum-ico">₽</div>
+        <div><div style="font-weight:900;font-size:16px;color:#111827">Ваш выбор и расчёт</div><div style="font-size:12.5px;color:#6b7280">Справка-расчёт по ПП РФ № 364</div></div>
+      </div>
+      <div class="sum-row"><span>Категория</span><b id="sumCat">Медики и педагоги</b></div>
+      <div class="sum-row"><span>Регион</span><b id="sumReg">Регионы РФ</b></div>
+      <div class="sum-row"><span>Модель</span><b id="sumModel">LADA Vesta / CNG</b></div>
+      <div class="sum-row"><span>Цена по ДКП</span><b id="sumPrice" class="mono">1 690 000 ₽</b></div>
+      <div id="sumResult" class="res-box"></div>
+      <div style="margin-top:14px;display:grid;gap:8px">
+        <a id="mainCtaBtn" href="https://ppdu.ru/cb20d6fb-a461-4b02-afb6-92854a6c68ec" target="_blank" rel="nofollow sponsored" class="btn-cta-main">Онлайн-заявка в банки на покупку авто →</a><button type="button" class="btn-sec-print" onclick="window.print()">🖨 Скачать / печать справки (PDF)</button>
+      </div>
+    </aside>
+  </div>
+
+  <div id="secTables">
+    <div class="sec-panel">
+      <h2 style="font-size:21px;font-weight:900;margin-bottom:6px">Сводная таблица субсидий и лимитов (ред. от 01.12.2026)</h2>
+      <p style="font-size:13.5px;color:#6b7280;margin-bottom:12px">Постановление Правительства РФ № 364 и № 719 · Аккредитованные банки: ВТБ, Совкомбанк, Газпромбанк, ОТП, Кредит Европа Банк, Авто Финанс Банк</p>
+      <table>
+        <thead><tr><th>Категория заёмщика</th><th>Скидка</th><th>Лимит цены</th><th>Ключевое требование</th></tr></thead>
+        <tbody>
+          <tr><td>«Семейный автомобиль» (2 детей)</td><td class="mono"><b>10%</b></td><td class="mono">до 2 000 000 ₽</td><td>Дети младше 18 лет на дату сделки</td></tr>
+          <tr><td>Многодетные (3+ детей)</td><td class="mono"><b>20%</b></td><td class="mono">до 2 300 000 ₽</td><td>7-местные авто (LADA Largus 7 мест)</td></tr>
+          <tr><td>Многодетные (5+ детей)</td><td class="mono"><b>20%</b></td><td class="mono">до 4 500 000 ₽</td><td>Микроавтобусы (SKM, ГАЗ Соболь)</td></tr>
+          <tr><td>Медики и педагоги госорганизаций</td><td class="mono"><b>20%</b></td><td class="mono">до 2 000 000 ₽</td><td>Справка из государственного/муниц. учреждения</td></tr>
+          <tr><td>Участники СВО и члены семей</td><td class="mono"><b>20% / 40%</b></td><td class="mono">до 2 млн / без лим.</td><td>40% — при ранении на авто с ручным упр.</td></tr>
+          <tr><td>Жители Дальнего Востока (ДФО)</td><td class="mono"><b>25%</b></td><td class="mono">до 2 000 000 ₽</td><td>Постоянная прописка в ДФО (от 1 ребёнка)</td></tr>
+          <tr><td>Электромобили и гибриды РФ</td><td class="mono"><b>35%</b></td><td class="mono">до 925 000 ₽</td><td>Для всех граждан РФ (от 2 500 баллов)</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="sec-panel">
+      <h2 style="font-size:21px;font-weight:900;margin-bottom:10px">Реестр сценариев, моделей и памяток заёмщика (24 разборов)</h2>
+      <div style="border-top:1px solid #e5e7eb"><a href="mediki-i-pedagogi-2027.html" style="display:flex;justify-content:space-between;align-items:center;padding:12px 14px;border-bottom:1px solid #e5e7eb;font-size:14px;font-weight:700;color:#111827"><span>Автокредит с господдержкой для медиков и педагогов в 2027 году (скидка 20%)</span><span style="color:#b45309;font-size:12px;white-space:nowrap;margin-left:12px">Подпрограммы ПП РФ № 364 →</span></a><a href="semeynyy-avtomobil-2-detey.html" style="display:flex;justify-content:space-between;align-items:center;padding:12px 14px;border-bottom:1px solid #e5e7eb;font-size:14px;font-weight:700;color:#111827"><span>Подпрограмма «Семейный автомобиль» для семей с 2 детьми (скидка 10%)</span><span style="color:#b45309;font-size:12px;white-space:nowrap;margin-left:12px">Подпрограммы ПП РФ № 364 →</span></a><a href="mnogodetnye-3-detey-7-mest.html" style="display:flex;justify-content:space-between;align-items:center;padding:12px 14px;border-bottom:1px solid #e5e7eb;font-size:14px;font-weight:700;color:#111827"><span>Льготный автокредит для многодетных семей с 3 и более детьми (20%, до 2,3 млн ₽)</span><span style="color:#b45309;font-size:12px;white-space:nowrap;margin-left:12px">Подпрограммы ПП РФ № 364 →</span></a><a href="mnogodetnye-5-detey-mikroavtobus.html" style="display:flex;justify-content:space-between;align-items:center;padding:12px 14px;border-bottom:1px solid #e5e7eb;font-size:14px;font-weight:700;color:#111827"><span>Субсидия 20% на семейный микроавтобус для семей с 5 и более детьми (до 4,5 млн ₽)</span><span style="color:#b45309;font-size:12px;white-space:nowrap;margin-left:12px">Подпрограммы ПП РФ № 364 →</span></a><a href="uchastnikam-svo-i-semyam.html" style="display:flex;justify-content:space-between;align-items:center;padding:12px 14px;border-bottom:1px solid #e5e7eb;font-size:14px;font-weight:700;color:#111827"><span>Автокредит с господдержкой для участников СВО и членов их семей (20% и 40%)</span><span style="color:#b45309;font-size:12px;white-space:nowrap;margin-left:12px">Подпрограммы ПП РФ № 364 →</span></a><a href="elektromobili-i-gibridy-35.html" style="display:flex;justify-content:space-between;align-items:center;padding:12px 14px;border-bottom:1px solid #e5e7eb;font-size:14px;font-weight:700;color:#111827"><span>Субсидия 35% (до 925 000 ₽) на отечественные электромобили и гибриды в 2027 году</span><span style="color:#b45309;font-size:12px;white-space:nowrap;margin-left:12px">Подпрограммы ПП РФ № 364 →</span></a><a href="isklyuchennye-modeli-2026.html" style="display:flex;justify-content:space-between;align-items:center;padding:12px 14px;border-bottom:1px solid #e5e7eb;font-size:14px;font-weight:700;color:#111827"><span>Почему Haval Jolion, Москвич 3 и Solaris исключили из госпрограммы с 1 декабря 2026</span><span style="color:#b45309;font-size:12px;white-space:nowrap;margin-left:12px">Реестр локализации ПП № 719 →</span></a><a href="vozvrat-kasko-i-dopov-353-fz.html" style="display:flex;justify-content:space-between;align-items:center;padding:12px 14px;border-bottom:1px solid #e5e7eb;font-size:14px;font-weight:700;color:#111827"><span>Как вернуть навязанное КАСКО и «карты помощи на дорогах» за 30 дней по закону № 353-ФЗ</span><span style="color:#b45309;font-size:12px;white-space:nowrap;margin-left:12px">Защита прав заёмщика →</span></a><a href="10-prichin-otkaza-v-gosprogramme.html" style="display:flex;justify-content:space-between;align-items:center;padding:12px 14px;border-bottom:1px solid #e5e7eb;font-size:14px;font-weight:700;color:#111827"><span>10 частых причин отказа в автокредите по госпрограмме в 2026–2027 году</span><span style="color:#b45309;font-size:12px;white-space:nowrap;margin-left:12px">Защита прав заёмщика →</span></a><a href="dalniy-vostok-dfo-skidka-25.html" style="display:flex;justify-content:space-between;align-items:center;padding:12px 14px;border-bottom:1px solid #e5e7eb;font-size:14px;font-weight:700;color:#111827"><span>Льготный автокредит на Дальнем Востоке (ДФО) со скидкой 25% в 2027 году</span><span style="color:#b45309;font-size:12px;white-space:nowrap;margin-left:12px">Подпрограммы ПП РФ № 364 →</span></a><a href="grazhdane-s-invalidnostyu-20.html" style="display:flex;justify-content:space-between;align-items:center;padding:12px 14px;border-bottom:1px solid #e5e7eb;font-size:14px;font-weight:700;color:#111827"><span>Автокредит с господдержкой для граждан с инвалидностью (скидка 20%)</span><span style="color:#b45309;font-size:12px;white-space:nowrap;margin-left:12px">Подпрограммы ПП РФ № 364 →</span></a><a href="lada-iskra-po-gosprogramme.html" style="display:flex;justify-content:space-between;align-items:center;padding:12px 14px;border-bottom:1px solid #e5e7eb;font-size:14px;font-weight:700;color:#111827"><span>LADA Iskra по госпрограмме 2026–2027</span><span style="color:#b45309;font-size:12px;white-space:nowrap;margin-left:12px">Разбор моделей 3000+ баллов →</span></a><a href="lada-vesta-po-gosprogramme.html" style="display:flex;justify-content:space-between;align-items:center;padding:12px 14px;border-bottom:1px solid #e5e7eb;font-size:14px;font-weight:700;color:#111827"><span>LADA Vesta и Vesta CNG по госпрограмме 2026–2027</span><span style="color:#b45309;font-size:12px;white-space:nowrap;margin-left:12px">Разбор моделей 3000+ баллов →</span></a><a href="lada-granta-po-gosprogramme.html" style="display:flex;justify-content:space-between;align-items:center;padding:12px 14px;border-bottom:1px solid #e5e7eb;font-size:14px;font-weight:700;color:#111827"><span>LADA Granta по госпрограмме 2026–2027</span><span style="color:#b45309;font-size:12px;white-space:nowrap;margin-left:12px">Разбор моделей 3000+ баллов →</span></a><a href="lada-largus-7-mest-gosprogramma.html" style="display:flex;justify-content:space-between;align-items:center;padding:12px 14px;border-bottom:1px solid #e5e7eb;font-size:14px;font-weight:700;color:#111827"><span>LADA Largus 7 мест по госпрограмме для многодетных семей (скидка 20%, лимит 2,3 млн ₽)</span><span style="color:#b45309;font-size:12px;white-space:nowrap;margin-left:12px">Разбор моделей 3000+ баллов →</span></a><a href="uaz-patriot-pikap-gosprogramma.html" style="display:flex;justify-content:space-between;align-items:center;padding:12px 14px;border-bottom:1px solid #e5e7eb;font-size:14px;font-weight:700;color:#111827"><span>УАЗ Патриот, Пикап и Хантер по госпрограмме 2026–2027</span><span style="color:#b45309;font-size:12px;white-space:nowrap;margin-left:12px">Разбор моделей 3000+ баллов →</span></a><a href="evolute-po-gosprogramme-35.html" style="display:flex;justify-content:space-between;align-items:center;padding:12px 14px;border-bottom:1px solid #e5e7eb;font-size:14px;font-weight:700;color:#111827"><span>Электромобили и гибриды Evolute (i-PRO, i-JOY, i-SPACE) со скидкой 35% до 925 000 ₽</span><span style="color:#b45309;font-size:12px;white-space:nowrap;margin-left:12px">Разбор моделей 3000+ баллов →</span></a><a href="gaz-sobol-gazel-skm-mikroavtobus.html" style="display:flex;justify-content:space-between;align-items:center;padding:12px 14px;border-bottom:1px solid #e5e7eb;font-size:14px;font-weight:700;color:#111827"><span>Минивэны SKM и ГАЗ Соболь / ГАЗель Next по госпрограмме (скидка 20%, до 4,5 млн ₽)</span><span style="color:#b45309;font-size:12px;white-space:nowrap;margin-left:12px">Разбор моделей 3000+ баллов →</span></a><a href="banki-uchastniki-gosprogrammy-2027.html" style="display:flex;justify-content:space-between;align-items:center;padding:12px 14px;border-bottom:1px solid #e5e7eb;font-size:14px;font-weight:700;color:#111827"><span>Список банков-участников льготного автокредитования в 2026–2027 году и ставки</span><span style="color:#b45309;font-size:12px;white-space:nowrap;margin-left:12px">Условия банков и кредитования →</span></a><a href="trebovaniya-k-epts-i-godu-vypuska.html" style="display:flex;justify-content:space-between;align-items:center;padding:12px 14px;border-bottom:1px solid #e5e7eb;font-size:14px;font-weight:700;color:#111827"><span>Требования к автомобилю и дате ЭПТС по Постановлению № 364 в 2026–2027 году</span><span style="color:#b45309;font-size:12px;white-space:nowrap;margin-left:12px">Условия банков и кредитования →</span></a><a href="pravilo-odnogo-avtokredita-2025-2027.html" style="display:flex;justify-content:space-between;align-items:center;padding:12px 14px;border-bottom:1px solid #e5e7eb;font-size:14px;font-weight:700;color:#111827"><span>Правило одного автокредита</span><span style="color:#b45309;font-size:12px;white-space:nowrap;margin-left:12px">Условия банков и кредитования →</span></a><a href="kak-oboyti-limit-2-milliona-rubley.html" style="display:flex;justify-content:space-between;align-items:center;padding:12px 14px;border-bottom:1px solid #e5e7eb;font-size:14px;font-weight:700;color:#111827"><span>Что делать, если цена автомобиля с допами дилера превышает лимит 2 000 000 ₽</span><span style="color:#b45309;font-size:12px;white-space:nowrap;margin-left:12px">Защита прав заёмщика →</span></a><a href="obyazatelno-li-kasko-po-gosprogramme.html" style="display:flex;justify-content:space-between;align-items:center;padding:12px 14px;border-bottom:1px solid #e5e7eb;font-size:14px;font-weight:700;color:#111827"><span>Обязательно ли оформлять КАСКО при покупке авто по госпрограмме в 2026–2027 году</span><span style="color:#b45309;font-size:12px;white-space:nowrap;margin-left:12px">Защита прав заёмщика →</span></a><a href="limity-byudzheta-2027-kogda-zakonchatsya.html" style="display:flex;justify-content:space-between;align-items:center;padding:12px 14px;border-bottom:1px solid #e5e7eb;font-size:14px;font-weight:700;color:#111827"><span>Бюджет госпрограммы на 2027 год (17,4 млрд ₽)</span><span style="color:#b45309;font-size:12px;white-space:nowrap;margin-left:12px">Аналитика бюджета 2027 →</span></a></div></div>
+    </div>
+  </div>
+</div></section>
+
+<footer><div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px">
+  <span>ГосАвтоСкан · Информационно-расчётный портал по ПП РФ № 364 и № 719 · 26.12.2026</span>
+  <span><a href="about.html" style="color:#b45309;font-weight:700">О проекте и источниках</a> · ainavigator14@gmail.com</span>
+</div></footer>
+<script src="gos.js"></script><div id="bankModal" class="bank-modal-bg" onclick="if(event.target===this)closeBankModal()"><div class="bank-modal">
+  <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+    <b style="font-size:18px;color:#111827">Банки-участники госпрограммы (ПП № 364)</b>
+    <button type="button" onclick="closeBankModal()" style="background:none;border:none;font-size:24px;cursor:pointer;color:#6b7280">×</button>
+  </div>
+  <p id="bmSummary" style="font-size:13px;font-weight:700;color:#b45309;margin-bottom:14px"></p>
+  <div class="bank-row"><div><b>ВТБ Автокредит</b><div style="font-size:12px;color:#6b7280">Взнос от 10% · Лимит 2027 г. активен</div></div><a href="#secTables" onclick="closeBankModal()" class="btn-next" style="padding:8px 14px;font-size:12.5px">Перейти →</a></div>
+  <div class="bank-row"><div><b>Совкомбанк (Халва Авто)</b><div style="font-size:12px;color:#6b7280">Взнос от 10% · Решение за 15 минут</div></div><a href="#secTables" onclick="closeBankModal()" class="btn-next" style="padding:8px 14px;font-size:12.5px">Перейти →</a></div>
+  <div class="bank-row"><div><b>Газпромбанк Авто</b><div style="font-size:12px;color:#6b7280">Субсидия в счёт первого взноса</div></div><a href="#secTables" onclick="closeBankModal()" class="btn-next" style="padding:8px 14px;font-size:12.5px">Перейти →</a></div>
+  <div class="bank-row"><div><b>ОТП Банк / Авто Финанс Банк</b><div style="font-size:12px;color:#6b7280">Оформление онлайн и в автосалоне</div></div><a href="#secTables" onclick="closeBankModal()" class="btn-next" style="padding:8px 14px;font-size:12.5px">Перейти →</a></div>
+  <p style="font-size:11.5px;color:#6b7280;margin-top:10px">Окончательная процентная ставка и размер субсидии подтверждаются банком при проверке документов.</p>
+</div></div>
+</body></html>
