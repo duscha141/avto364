@@ -93,3 +93,26 @@ footer{padding:28px 0 44px;color:#6b7280;font-size:13px;border-top:1px solid #e5
 .bank-modal-bg.open{display:flex}
 .bank-modal{background:#fff;border-radius:20px;max-width:520px;width:100%;padding:24px;box-shadow:0 25px 50px rgba(0,0,0,.25)}
 .bank-row{display:flex;justify-content:space-between;align-items:center;padding:12px 14px;border:1px solid #e5e7eb;border-radius:12px;margin-bottom:8px;gap:10px}
+
+
+/* === MOBILE FIX === */
+html, body { max-width: 100%; overflow-x: hidden; }
+@media (max-width: 720px) {
+  .hdr-in, header .wrap, .nav-row, nav {
+    flex-wrap: wrap !important;
+    gap: 8px !important;
+  }
+  nav {
+    width: 100% !important;
+    justify-content: flex-start !important;
+    overflow-x: auto;
+    padding-bottom: 4px;
+  }
+  nav a, nav button {
+    font-size: 13px !important;
+    padding: 6px 10px !important;
+    white-space: nowrap;
+  }
+  .hero h1 { font-size: 26px !important; line-height: 1.2 !important; }
+  .tbl-wrap, table { display: block; max-width: 100%; overflow-x: auto; }
+}
