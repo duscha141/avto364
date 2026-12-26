@@ -340,7 +340,7 @@ aside.sum-card {
   }
   .tile {
     position: relative !important;
-    padding: 10px 26px 10px 10px !important;
+    padding: 10px 10px !important;
     min-height: 0 !important;
     width: 100% !important;
     display: flex !important;
@@ -356,9 +356,10 @@ aside.sum-card {
     font-size: 11px !important;
   }
   .tile b {
-    font-size: 13px !important;
+    font-size: 12.5px !important;
     line-height: 1.25 !important;
-    word-break: break-word !important;
+    word-break: normal !important;
+    overflow-wrap: normal !important;
   }
   .tile span {
     font-size: 11px !important;
