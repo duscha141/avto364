@@ -490,3 +490,18 @@ body, h1, h2, h3, h4, .hero h1, .panel h2, .panel h3, .logo, .tile b,
 .logo { color: #1e293b !important; }
 .nav-links a { color: #475569 !important; }
 .nav-links a:hover { color: #2563eb !important; }
+/* === HERO GRADIENT AND FAVICON v28 === */
+.hero {
+  background: linear-gradient(135deg, #e0ebff 0%, #ede9fe 52%, #d1fae5 100%) !important;
+  border-bottom: 1px solid #cbd5e1 !important;
+}
+.hero h1 {
+  background: linear-gradient(135deg, #1e293b 0%, #1d4ed8 58%, #0284c7 100%) !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+}
+.logo-badge, .logo span:first-child, header .logo b, header .logo span {
+  background: linear-gradient(135deg, #1d4ed8 0%, #4f46e5 55%, #0284c7 100%) !important;
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+}
