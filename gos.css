@@ -393,14 +393,14 @@ input[type="checkbox"] { accent-color: #2563eb !important; }
 .tile-grid .tile:nth-child(5) { background: linear-gradient(135deg, #eef2ff 0%, #e0e7ff 100%) !important; border-color: #c7d2fe !important; }
 .tile-grid .tile:nth-child(6) { background: linear-gradient(135deg, #f0fdfa 0%, #ccfbf1 100%) !important; border-color: #99f6e4 !important; }
 .tile-grid .tile:nth-child(n+7) { background: linear-gradient(135deg, #f8fafc 0%, #eef2ff 100%) !important; border-color: #cbd5e1 !important; }
-.tile:hover { transform: translateY(-2px) !important; box-shadow: 0 10px 22px rgba(37, 99, 235, 0.12) !important; }
-.tile.on, .tile.active, .tile.sel, .tile[aria-checked="true"], .tile[class*="act"], .tile[class*="sel"] {
+.tile-grid .tile:hover { transform: translateY(-2px) !important; box-shadow: 0 10px 22px rgba(37, 99, 235, 0.12) !important; }
+.tile-grid .tile.on, .tile-grid .tile.active, .tile-grid .tile.sel, .tile-grid .tile[aria-checked="true"], .tile-grid .tile[class*="act"], .tile-grid .tile[class*="sel"] {
   background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%) !important;
   border-color: #1e40af !important;
   color: #ffffff !important;
   box-shadow: 0 10px 24px rgba(37, 99, 235, 0.28) !important;
 }
-.tile.on b, .tile.active b, .tile.sel b, .tile[class*="act"] b, .tile[class*="sel"] b { color: #ffffff !important; }
-.tile.on span, .tile.active span, .tile.sel span, .tile[class*="act"] span, .tile[class*="sel"] span { background: rgba(255, 255, 255, 0.2) !important; color: #ffffff !important; }
-.tile.on .tile-chk, .tile.active .tile-chk, .tile.sel .tile-chk, .tile[class*="act"] .tile-chk, .tile[class*="sel"] .tile-chk { background: #ffffff !important; color: #2563eb !important; }
+.tile-grid .tile.on b, .tile-grid .tile.active b, .tile-grid .tile.sel b, .tile-grid .tile[class*="act"] b, .tile-grid .tile[class*="sel"] b { color: #ffffff !important; }
+.tile-grid .tile.on span, .tile-grid .tile.active span, .tile-grid .tile.sel span, .tile-grid .tile[class*="act"] span, .tile-grid .tile[class*="sel"] span { background: rgba(255, 255, 255, 0.22) !important; color: #ffffff !important; }
+.tile-grid .tile.on .tile-chk, .tile-grid .tile.active .tile-chk, .tile-grid .tile.sel .tile-chk, .tile-grid .tile[class*="act"] .tile-chk, .tile-grid .tile[class*="sel"] .tile-chk { background: #ffffff !important; color: #2563eb !important; }
 a[href*="b2c.pampadu.ru"] { background: #eff6ff !important; border: 1.5px solid #93c5fd !important; color: #1d4ed8 !important; box-shadow: none !important; }
