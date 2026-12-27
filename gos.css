@@ -618,3 +618,42 @@ aside.sum-card .btn-sec, aside.sum-card button:not(.btn-cta) {
     max-width: 100% !important;
   }
 }
+/* === FINAL V44 POLISH === */
+.reg-grid {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 14px !important;
+}
+.reg-grid > :not(a) { grid-column: 1 / -1 !important; }
+#secTables table { width: 100% !important; table-layout: auto !important; }
+
+@media (max-width: 768px) {
+  .tile-grid .tile { padding: 9px 8px !important; border-radius: 12px !important; }
+  .tile-grid .tile b { font-size: 12px !important; line-height: 1.2 !important; }
+  .tile-grid .tile span { font-size: 10px !important; line-height: 1.2 !important; padding: 2px 5px !important; }
+
+  #secTables thead th { padding: 8px 5px !important; font-size: 10px !important; }
+  #secTables tbody td { padding: 8px 5px !important; font-size: 11px !important; line-height: 1.25 !important; word-break: normal !important; overflow-wrap: normal !important; }
+  #secTables tbody td:nth-child(2) { font-size: 12px !important; white-space: nowrap !important; }
+  #secTables tbody td:nth-child(3) { font-size: 10.5px !important; white-space: nowrap !important; }
+
+  .reg-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 8px !important;
+  }
+  .reg-grid a {
+    padding: 11px 9px !important;
+    border-radius: 12px !important;
+    gap: 8px !important;
+  }
+  .reg-grid a span:first-child { font-size: 12.5px !important; line-height: 1.25 !important; }
+  .reg-grid a span:last-child {
+    font-size: 9.5px !important;
+    line-height: 1.2 !important;
+    padding: 3px 6px !important;
+    white-space: nowrap !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+    max-width: 100% !important;
+  }
+}
