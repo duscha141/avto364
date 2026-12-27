@@ -688,3 +688,50 @@ aside.sum-card .btn-sec, aside.sum-card button:not(.btn-cta) {
   color: #ffffff !important;
   box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25) !important;
 }
+/* === MOBILE 2X2 UNIFIED V40 === */
+@media (max-width: 768px) {
+  .tile-grid,
+  div:has(> a[href$=".html"]:nth-of-type(5)) {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 8px !important;
+    width: 100% !important;
+  }
+  div:has(> a[href$=".html"]:nth-of-type(5)) > :not(a) {
+    grid-column: 1 / -1 !important;
+  }
+  .tile-grid .tile {
+    padding: 10px 9px !important;
+    border-radius: 12px !important;
+    min-width: 0 !important;
+  }
+  .tile-grid .tile:last-child:nth-child(odd) {
+    grid-column: span 2 !important;
+  }
+  section a[href$=".html"]:not(.logo):not(.btn-next):not(.btn-cta) {
+    padding: 12px 10px !important;
+    border-radius: 12px !important;
+    gap: 8px !important;
+    min-width: 0 !important;
+  }
+  section a[href$=".html"]:not(.logo):not(.btn-next):not(.btn-cta) span:first-child {
+    font-size: 13px !important;
+    line-height: 1.25 !important;
+    word-break: break-word !important;
+  }
+  section a[href$=".html"]:not(.logo):not(.btn-next):not(.btn-cta) span:last-child {
+    font-size: 10.5px !important;
+    padding: 3px 7px !important;
+  }
+  #wiz button:not(.btn-next):not(.btn-cta) {
+    padding: 8px 12px !important;
+    font-size: 12.5px !important;
+  }
+  #mobStickyBar {
+    background: #1e293b !important;
+    border-top: 1px solid #3b82f6 !important;
+  }
+  #mobStickyBar .msb-btn {
+    background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%) !important;
+  }
+}
