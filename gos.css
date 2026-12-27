@@ -646,3 +646,20 @@ aside.sum-card .btn-sec, aside.sum-card button:not(.btn-cta) {
 .sec-panel > div:first-child {
   color: #1d4ed8 !important;
 }
+/* === FIX BREADCRUMB PILL v38 === */
+.hero > .wrap > div:first-child {
+  display: inline-flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 8px !important;
+  width: auto !important;
+  max-width: 100% !important;
+  padding: 6px 14px !important;
+  border-radius: 12px !important;
+}
+.hero > .wrap > div:first-child a[href="index.html"] {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+}
