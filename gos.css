@@ -408,25 +408,24 @@ input[type="checkbox"] { accent-color: #2563eb !important; }
 .tile-grid .tile.on .tile-chk, .tile-grid .tile.active .tile-chk, .tile-grid .tile.sel .tile-chk, .tile-grid .tile[class*="act"] .tile-chk, .tile-grid .tile[class*="sel"] .tile-chk { background: #2563eb !important; color: #ffffff !important; }
 a[href*="b2c.pampadu.ru"] { background: #eff6ff !important; border: 1.5px solid #93c5fd !important; color: #1d4ed8 !important; box-shadow: none !important; }
 /* === TABLE AND REGISTRY POLISH v25 === */
-#secTables table { width: 100% !important; border-collapse: separate !important; border-spacing: 0 6px !important; }
-#secTables thead th { background: #f1f5f9 !important; color: #475569 !important; padding: 10px 14px !important; font-size: 11.5px !important; }
+#secTables table { width: 100% !important; border-collapse: separate !important; border-spacing: 0 8px !important; }
+#secTables thead th { background: #e2e8f0 !important; color: #334155 !important; padding: 11px 14px !important; font-size: 12px !important; font-weight: 700 !important; }
 #secTables thead th:first-child { border-radius: 10px 0 0 10px; }
 #secTables thead th:last-child { border-radius: 0 10px 10px 0; }
-#secTables tbody tr { background: #f8fafc !important; transition: transform .15s, background .15s; }
-#secTables tbody tr:hover { background: #eff6ff !important; }
-#secTables tbody td { padding: 12px 14px !important; border-top: 1px solid #e2e8f0 !important; border-bottom: 1px solid #e2e8f0 !important; font-size: 14px !important; }
-#secTables tbody td:first-child { border-left: 1px solid #e2e8f0 !important; border-radius: 10px 0 0 10px; font-weight: 600 !important; color: #0f172a !important; }
-#secTables tbody td:last-child { border-right: 1px solid #e2e8f0 !important; border-radius: 0 10px 10px 0; }
-#secTables tbody td:nth-child(2) { color: #1d4ed8 !important; font-weight: 800 !important; }
+#secTables tbody tr { background: #f8fafc !important; }
+#secTables tbody tr:hover { background: #dbeafe !important; }
+#secTables tbody td { padding: 13px 14px !important; border-top: 1.5px solid #cbd5e1 !important; border-bottom: 1.5px solid #cbd5e1 !important; font-size: 14.5px !important; }
+#secTables tbody td:first-child { border-left: 1.5px solid #cbd5e1 !important; border-radius: 10px 0 0 10px; font-weight: 700 !important; color: #0f172a !important; }
+#secTables tbody td:last-child { border-right: 1.5px solid #cbd5e1 !important; border-radius: 0 10px 10px 0; }
+#secTables tbody td:nth-child(2) { color: #1d4ed8 !important; font-weight: 800 !important; font-size: 15.5px !important; }
 
-section:has(a[href$=".html"]:nth-of-type(5)) > div,
-section:has(a[href="mediki-i-pedagogi-2027.html"]) > div {
+div:has(> a[href$=".html"]:nth-of-type(5)) {
   display: grid !important;
   grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-  gap: 12px !important;
+  gap: 16px !important;
+  margin-top: 18px !important;
 }
-section:has(a[href$=".html"]:nth-of-type(5)) > div > :not(a),
-section:has(a[href="mediki-i-pedagogi-2027.html"]) > div > :not(a) {
+div:has(> a[href$=".html"]:nth-of-type(5)) > :not(a) {
   grid-column: 1 / -1 !important;
 }
 section a[href$=".html"]:not(.logo):not(.btn-next):not(.btn-cta) {
@@ -434,33 +433,47 @@ section a[href$=".html"]:not(.logo):not(.btn-next):not(.btn-cta) {
   flex-direction: column !important;
   align-items: flex-start !important;
   justify-content: space-between !important;
-  gap: 10px !important;
-  padding: 16px 18px !important;
-  border-radius: 14px !important;
-  background: linear-gradient(135deg, #ffffff 0%, #f8faff 100%) !important;
-  border: 1.5px solid #e2e8f0 !important;
+  gap: 14px !important;
+  padding: 20px 22px !important;
+  border-radius: 16px !important;
+  border: 1.5px solid #cbd5e1 !important;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05) !important;
   text-decoration: none !important;
   transition: all .18s ease !important;
 }
+section a[href$=".html"]:not(.logo):not(.btn-next):not(.btn-cta):nth-of-type(4n+1) { background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%) !important; border-color: #93c5fd !important; }
+section a[href$=".html"]:not(.logo):not(.btn-next):not(.btn-cta):nth-of-type(4n+2) { background: linear-gradient(135deg, #f5f3ff 0%, #e9d5ff 100%) !important; border-color: #c4b5fd !important; }
+section a[href$=".html"]:not(.logo):not(.btn-next):not(.btn-cta):nth-of-type(4n+3) { background: linear-gradient(135deg, #ecfdf5 0%, #d1fae5 100%) !important; border-color: #6ee7b7 !important; }
+section a[href$=".html"]:not(.logo):not(.btn-next):not(.btn-cta):nth-of-type(4n+4) { background: linear-gradient(135deg, #eef2ff 0%, #c7d2fe 100%) !important; border-color: #a5b4fc !important; }
+
 section a[href$=".html"]:not(.logo):not(.btn-next):not(.btn-cta):hover {
   border-color: #2563eb !important;
-  background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%) !important;
   transform: translateY(-2px);
-  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.1) !important;
+  box-shadow: 0 10px 24px rgba(37, 99, 235, 0.14) !important;
 }
-section a[href$=".html"]:not(.logo):not(.btn-next):not(.btn-cta) span {
+section a[href$=".html"]:not(.logo):not(.btn-next):not(.btn-cta) span:first-child {
+  display: block !important;
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+  font-size: 16.5px !important;
+  line-height: 1.35 !important;
+  font-weight: 700 !important;
+  color: #0f172a !important;
+}
+section a[href$=".html"]:not(.logo):not(.btn-next):not(.btn-cta) span:last-child {
   display: inline-block !important;
-  background: #eff6ff !important;
+  background: rgba(255, 255, 255, 0.85) !important;
   color: #1d4ed8 !important;
-  border: 1px solid #bfdbfe !important;
-  padding: 3px 9px !important;
-  border-radius: 7px !important;
-  font-size: 11.5px !important;
-  font-weight: 600 !important;
+  border: 1px solid rgba(37, 99, 235, 0.25) !important;
+  padding: 4px 11px !important;
+  border-radius: 8px !important;
+  font-size: 12.5px !important;
+  font-weight: 700 !important;
 }
 @media (max-width: 768px) {
-  section:has(a[href$=".html"]:nth-of-type(5)) > div,
-  section:has(a[href="mediki-i-pedagogi-2027.html"]) > div {
+  div:has(> a[href$=".html"]:nth-of-type(5)) {
     grid-template-columns: 1fr !important;
+    gap: 12px !important;
   }
 }
