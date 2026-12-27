@@ -545,3 +545,21 @@ aside.sum-card a[href*="b2c.pampadu.ru"] {
   color: #1d4ed8 !important;
   box-shadow: none !important;
 }
+/* === CHECKBOX ROWS CONTRAST v32 === */
+#wiz label:has(input[type="checkbox"]),
+.chk-row, .cond-row {
+  background: linear-gradient(135deg, #f1f5f9 0%, #e2e8f0 100%) !important;
+  border: 1.5px solid #cbd5e1 !important;
+  border-radius: 12px !important;
+  color: #1e293b !important;
+  font-weight: 500 !important;
+  transition: all .18s ease !important;
+}
+#wiz label:has(input[type="checkbox"]:checked),
+.chk-row:has(input:checked), .cond-row:has(input:checked) {
+  background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%) !important;
+  border: 1.5px solid #60a5fa !important;
+  color: #0f172a !important;
+  font-weight: 600 !important;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.08) !important;
+}
