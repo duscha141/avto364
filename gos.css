@@ -477,3 +477,16 @@ section a[href$=".html"]:not(.logo):not(.btn-next):not(.btn-cta) span:last-child
     gap: 12px !important;
   }
 }
+/* === SOFT SLATE INSTEAD OF BLACK v27 === */
+body, h1, h2, h3, h4, .hero h1, .panel h2, .panel h3, .logo, .tile b,
+#secTables tbody td:first-child, section a[href$=".html"] span:first-child {
+  color: #1e293b !important;
+}
+.logo-badge, .logo span:first-child, header .logo b, header .logo span {
+  background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%) !important;
+  color: #ffffff !important;
+  border-radius: 9px !important;
+}
+.logo { color: #1e293b !important; }
+.nav-links a { color: #475569 !important; }
+.nav-links a:hover { color: #2563eb !important; }
