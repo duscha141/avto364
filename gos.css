@@ -505,3 +505,12 @@ body, h1, h2, h3, h4, .hero h1, .panel h2, .panel h3, .logo, .tile b,
   color: #ffffff !important;
   -webkit-text-fill-color: #ffffff !important;
 }
+/* === HERO BADGE POLISH v29 === */
+.hero > .wrap > div:first-child,
+.hero .badge, .hero .pill, .hero [class*="tag"], .hero [class*="status"] {
+  background: linear-gradient(135deg, #dbeafe 0%, #e0e7ff 100%) !important;
+  border: 1.5px solid #93c5fd !important;
+  color: #1e3a8a !important;
+  font-weight: 600 !important;
+  box-shadow: 0 4px 14px rgba(37, 99, 235, 0.12) !important;
+}
