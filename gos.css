@@ -407,3 +407,60 @@ input[type="checkbox"] { accent-color: #2563eb !important; }
 .tile-grid .tile.on span, .tile-grid .tile.active span, .tile-grid .tile.sel span, .tile-grid .tile[class*="act"] span, .tile-grid .tile[class*="sel"] span { background: #ffffff !important; color: #1d4ed8 !important; }
 .tile-grid .tile.on .tile-chk, .tile-grid .tile.active .tile-chk, .tile-grid .tile.sel .tile-chk, .tile-grid .tile[class*="act"] .tile-chk, .tile-grid .tile[class*="sel"] .tile-chk { background: #2563eb !important; color: #ffffff !important; }
 a[href*="b2c.pampadu.ru"] { background: #eff6ff !important; border: 1.5px solid #93c5fd !important; color: #1d4ed8 !important; box-shadow: none !important; }
+/* === TABLE AND REGISTRY POLISH v25 === */
+#secTables table { width: 100% !important; border-collapse: separate !important; border-spacing: 0 6px !important; }
+#secTables thead th { background: #f1f5f9 !important; color: #475569 !important; padding: 10px 14px !important; font-size: 11.5px !important; }
+#secTables thead th:first-child { border-radius: 10px 0 0 10px; }
+#secTables thead th:last-child { border-radius: 0 10px 10px 0; }
+#secTables tbody tr { background: #f8fafc !important; transition: transform .15s, background .15s; }
+#secTables tbody tr:hover { background: #eff6ff !important; }
+#secTables tbody td { padding: 12px 14px !important; border-top: 1px solid #e2e8f0 !important; border-bottom: 1px solid #e2e8f0 !important; font-size: 14px !important; }
+#secTables tbody td:first-child { border-left: 1px solid #e2e8f0 !important; border-radius: 10px 0 0 10px; font-weight: 600 !important; color: #0f172a !important; }
+#secTables tbody td:last-child { border-right: 1px solid #e2e8f0 !important; border-radius: 0 10px 10px 0; }
+#secTables tbody td:nth-child(2) { color: #1d4ed8 !important; font-weight: 800 !important; }
+
+section:has(a[href$=".html"]:nth-of-type(5)) > div,
+section:has(a[href="mediki-i-pedagogi-2027.html"]) > div {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 12px !important;
+}
+section:has(a[href$=".html"]:nth-of-type(5)) > div > :not(a),
+section:has(a[href="mediki-i-pedagogi-2027.html"]) > div > :not(a) {
+  grid-column: 1 / -1 !important;
+}
+section a[href$=".html"]:not(.logo):not(.btn-next):not(.btn-cta) {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  justify-content: space-between !important;
+  gap: 10px !important;
+  padding: 16px 18px !important;
+  border-radius: 14px !important;
+  background: linear-gradient(135deg, #ffffff 0%, #f8faff 100%) !important;
+  border: 1.5px solid #e2e8f0 !important;
+  text-decoration: none !important;
+  transition: all .18s ease !important;
+}
+section a[href$=".html"]:not(.logo):not(.btn-next):not(.btn-cta):hover {
+  border-color: #2563eb !important;
+  background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%) !important;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.1) !important;
+}
+section a[href$=".html"]:not(.logo):not(.btn-next):not(.btn-cta) span {
+  display: inline-block !important;
+  background: #eff6ff !important;
+  color: #1d4ed8 !important;
+  border: 1px solid #bfdbfe !important;
+  padding: 3px 9px !important;
+  border-radius: 7px !important;
+  font-size: 11.5px !important;
+  font-weight: 600 !important;
+}
+@media (max-width: 768px) {
+  section:has(a[href$=".html"]:nth-of-type(5)) > div,
+  section:has(a[href="mediki-i-pedagogi-2027.html"]) > div {
+    grid-template-columns: 1fr !important;
+  }
+}
