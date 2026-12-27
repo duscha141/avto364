@@ -722,3 +722,20 @@ aside.sum-card .btn-sec, aside.sum-card button:not(.btn-cta) {
     border-top: 1px dashed #cbd5e1 !important;
   }
 }
+/* === PC CHECKBOX GRADIENT V47 === */
+#wiz label:has(input[type="checkbox"]),
+#wiz div:has(> input[type="checkbox"]) {
+  background: linear-gradient(135deg, #f1f5f9 0%, #e2e8f0 100%) !important;
+  border: 1.5px solid #cbd5e1 !important;
+  border-radius: 12px !important;
+  color: #1e293b !important;
+  font-weight: 500 !important;
+}
+#wiz label:has(input[type="checkbox"]:checked),
+#wiz div:has(> input[type="checkbox"]:checked) {
+  background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%) !important;
+  border: 1.5px solid #60a5fa !important;
+  color: #0f172a !important;
+  font-weight: 600 !important;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.08) !important;
+}
