@@ -663,3 +663,28 @@ aside.sum-card .btn-sec, aside.sum-card button:not(.btn-cta) {
   box-shadow: none !important;
   padding: 0 !important;
 }
+/* === SUB-PILLS TOGGLE v39 === */
+#wiz button:not(.btn-next):not(.btn-cta),
+.sub-pills button, .seg-btn, .pill-btn {
+  background: #f1f5f9 !important;
+  border: 1.5px solid #94a3b8 !important;
+  color: #1e293b !important;
+  font-weight: 600 !important;
+  border-radius: 999px !important;
+  transition: all .18s ease !important;
+}
+#wiz button:not(.btn-next):not(.btn-cta):hover,
+.sub-pills button:hover, .seg-btn:hover, .pill-btn:hover {
+  background: #e0ebff !important;
+  border-color: #3b82f6 !important;
+}
+#wiz button.on:not(.btn-next):not(.btn-cta),
+#wiz button.active:not(.btn-next):not(.btn-cta),
+#wiz button.sel:not(.btn-next):not(.btn-cta),
+#wiz button[aria-pressed="true"]:not(.btn-next):not(.btn-cta),
+.sub-pills button.on, .sub-pills button.active, .seg-btn.on, .seg-btn.active, .pill-btn.on, .pill-btn.active {
+  background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%) !important;
+  border-color: #1d4ed8 !important;
+  color: #ffffff !important;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25) !important;
+}
