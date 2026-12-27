@@ -386,19 +386,20 @@ input[type="number"], input[type="text"], select { border: 1.5px solid #cbd5e1 !
 input:focus, select:focus { border-color: #2563eb !important; background: #ffffff !important; outline: none !important; }
 input[type="checkbox"] { accent-color: #2563eb !important; }
 /* === COLORFUL GRADIENT TILES v20 === */
-.tile-grid .tile { background: #f8fafc !important; border: 1.5px solid #e2e8f0 !important; color: #0f172a !important; }
-.tile-grid .tile:nth-child(1) { background: linear-gradient(135deg, #f8faff 0%, #eff6ff 100%) !important; }
-.tile-grid .tile:nth-child(2) { background: linear-gradient(135deg, #faf8ff 0%, #f3e8ff 100%) !important; }
-.tile-grid .tile:nth-child(3) { background: linear-gradient(135deg, #f6fdf9 0%, #ecfdf5 100%) !important; }
-.tile-grid .tile:nth-child(4) { background: linear-gradient(135deg, #f7fbff 0%, #e0f2fe 100%) !important; }
-.tile-grid .tile:nth-child(5) { background: linear-gradient(135deg, #f8f9ff 0%, #eef2ff 100%) !important; }
-.tile-grid .tile:nth-child(6) { background: linear-gradient(135deg, #f6fdfa 0%, #ccfbf1 100%) !important; }
-.tile-grid .tile:hover { border-color: #93c5fd !important; transform: translateY(-1px) !important; }
+.tile-grid .tile { background: linear-gradient(135deg, #f1f5f9 0%, #e2e8f0 100%) !important; border: 1.5px solid #cbd5e1 !important; color: #0f172a !important; }
+.tile-grid .tile:nth-child(1) { background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%) !important; border-color: #93c5fd !important; }
+.tile-grid .tile:nth-child(2) { background: linear-gradient(135deg, #f5f3ff 0%, #e9d5ff 100%) !important; border-color: #c4b5fd !important; }
+.tile-grid .tile:nth-child(3) { background: linear-gradient(135deg, #ecfdf5 0%, #a7f3d0 100%) !important; border-color: #6ee7b7 !important; }
+.tile-grid .tile:nth-child(4) { background: linear-gradient(135deg, #e0f2fe 0%, #bae6fd 100%) !important; border-color: #7dd3fc !important; }
+.tile-grid .tile:nth-child(5) { background: linear-gradient(135deg, #eef2ff 0%, #c7d2fe 100%) !important; border-color: #a5b4fc !important; }
+.tile-grid .tile:nth-child(6) { background: linear-gradient(135deg, #ccfbf1 0%, #99f6e4 100%) !important; border-color: #5eead4 !important; }
+.tile-grid .tile:nth-child(n+7) { background: linear-gradient(135deg, #f1f5f9 0%, #e0e7ff 100%) !important; border-color: #cbd5e1 !important; }
+.tile-grid .tile:hover { transform: translateY(-2px) !important; box-shadow: 0 8px 20px rgba(37, 99, 235, 0.12) !important; }
 .tile-grid .tile.on, .tile-grid .tile.active, .tile-grid .tile.sel, .tile-grid .tile[aria-checked="true"], .tile-grid .tile[class*="act"], .tile-grid .tile[class*="sel"] {
-  background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%) !important;
-  border: 2px solid #2563eb !important;
+  background: linear-gradient(135deg, #dbeafe 0%, #93c5fd 100%) !important;
+  border: 2.5px solid #2563eb !important;
   color: #0f172a !important;
-  box-shadow: 0 6px 16px rgba(37, 99, 235, 0.14) !important;
+  box-shadow: 0 8px 22px rgba(37, 99, 235, 0.22) !important;
 }
 .tile-grid .tile.on b, .tile-grid .tile.active b, .tile-grid .tile.sel b, .tile-grid .tile[class*="act"] b, .tile-grid .tile[class*="sel"] b { color: #0f172a !important; }
 .tile-grid .tile.on span, .tile-grid .tile.active span, .tile-grid .tile.sel span, .tile-grid .tile[class*="act"] span, .tile-grid .tile[class*="sel"] span { background: #ffffff !important; color: #1d4ed8 !important; }
