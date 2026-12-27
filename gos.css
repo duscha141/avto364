@@ -555,3 +555,62 @@ aside.sum-card .btn-sec, aside.sum-card button:not(.btn-cta) {
   background: rgba(255, 255, 255, 0.85) !important;
   border: 1.5px solid #cbd5e1 !important;
 }
+/* === CHECKBOX ROWS CONTRAST v32 === */
+#wiz div:has(> input[type="checkbox"]),
+#wiz label:has(> input[type="checkbox"]),
+.chk, .chk-row, .cond-row {
+  background: linear-gradient(135deg, #f1f5f9 0%, #e2e8f0 100%) !important;
+  border: 1.5px solid #cbd5e1 !important;
+  border-radius: 12px !important;
+  color: #1e293b !important;
+  font-weight: 500 !important;
+  transition: all .18s ease !important;
+}
+#wiz div:has(> input[type="checkbox"]:checked),
+#wiz label:has(> input[type="checkbox"]:checked),
+.chk:has(input:checked), .chk-row:has(input:checked), .cond-row:has(input:checked) {
+  background: linear-gradient(135deg, #dbeafe 0%, #bfdbfe 100%) !important;
+  border: 1.5px solid #3b82f6 !important;
+  color: #0f172a !important;
+  font-weight: 600 !important;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.12) !important;
+}
+aside.sum-card {
+  background: linear-gradient(155deg, #dbeafe 0%, #ede9fe 52%, #d1fae5 100%) !important;
+  border: 2px solid #93c5fd !important;
+  box-shadow: 0 20px 44px rgba(37, 99, 235, 0.16) !important;
+}
+aside.sum-card > div:first-child {
+  background: rgba(255, 255, 255, 0.82) !important;
+  border: 1px solid rgba(255, 255, 255, 0.95) !important;
+  padding: 12px 14px !important;
+  border-radius: 14px !important;
+  margin-bottom: 14px !important;
+}
+aside.sum-card > div:first-child > span:first-child,
+aside.sum-card [class*="ico"] {
+  background: linear-gradient(135deg, #2563eb 0%, #4f46e5 100%) !important;
+  color: #ffffff !important;
+}
+aside.sum-card .sum-row {
+  padding: 8px 4px !important;
+  border-bottom: 1px dashed rgba(30, 58, 138, 0.22) !important;
+}
+#sumResult {
+  background: rgba(255, 255, 255, 0.94) !important;
+  border: 1.5px solid #6ee7b7 !important;
+  box-shadow: 0 8px 22px rgba(5, 150, 105, 0.12) !important;
+  border-radius: 16px !important;
+  padding: 16px !important;
+  margin: 14px 0 !important;
+}
+aside.sum-card a[href*="b2c.pampadu.ru"] {
+  background: #ffffff !important;
+  border: 1.5px solid #60a5fa !important;
+  color: #1d4ed8 !important;
+  box-shadow: 0 2px 8px rgba(37, 99, 235, 0.08) !important;
+}
+aside.sum-card .btn-sec, aside.sum-card button:not(.btn-cta) {
+  background: rgba(255, 255, 255, 0.88) !important;
+  border: 1.5px solid #cbd5e1 !important;
+}
